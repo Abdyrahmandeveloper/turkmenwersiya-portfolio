@@ -1,2 +1,2 @@
 # turkmenwersiya-portfolio
-TurkmenWersiya kisisel portfolyo sitesi
+TürkmenWersiya kisisel portfolyo sitesi
