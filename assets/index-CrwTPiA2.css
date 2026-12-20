@@ -4,4 +4,4 @@
 
 .shot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .shot-grid[data-count="1"]{grid-template-columns:minmax(0,340px)}
-@media (min-width:640px){.shot-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}.w-\[160px\]{width:160px}/*NP-THUMB*/@media (min-width:640px){.sm\:w-\[480px\]{width:480px}}
+@media (min-width:640px){.shot-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}.w-\[160px\]{width:160px}/*NP-THUMB*/@media (min-width:640px){.sm\:w-\[480px\]{width:480px}}@media (hover:none){.group:hover,.group:hover *{translate:none!important;scale:none!important;transform:none!important}}@media (max-width:768px){.group:hover,.group:hover *{translate:none!important;scale:none!important;transform:none!important}}
