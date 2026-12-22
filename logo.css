@@ -1,0 +1,174 @@
+/* ==========================================================================
+   TürkmenWersiya — başlık logosu
+   Görsel ölçüleri orijinal logodan gelir: işaret 211×98, yazı 725×84.
+   --lh değişkeni logonun yüksekliğini belirler; genişlikler ondan türer.
+   ========================================================================== */
+.tw-logo {
+  --lh: 21px;
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--lh) * 0.3);
+  padding: 4px 2px;
+  border-radius: 12px;
+  line-height: 1;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (min-width: 600px) {
+  .tw-logo {
+    --lh: 26px;
+  }
+}
+
+.tw-logo__inner {
+  display: inline-flex;
+  align-items: center;
+  gap: inherit;
+}
+
+/* Ortak görsel kutusu */
+.tw-logo__mark,
+.tw-logo__word {
+  display: block;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  opacity: 1;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* İşaret: küçük ekranda da görünür, mavi nokta ile birlikte */
+.tw-logo__mark {
+  position: relative;
+  flex: none;
+  height: var(--lh);
+  width: calc(var(--lh) * 211 / 98);
+  background-image: url("/images/logo-mark-light.png");
+  filter: drop-shadow(0 3px 8px rgba(20, 19, 17, 0.16));
+  transform-origin: 58% 50%;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.4s ease;
+  animation: tw-logo-mark-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+/* Yazı: dar ekranda gizlenir, marka işareti yalnız kalır */
+.tw-logo__word {
+  display: none;
+  height: calc(var(--lh) * 84 / 98);
+  width: calc(var(--lh) * 725 / 98);
+  margin-top: calc(var(--lh) * -0.031);
+  background-image: url("/images/logo-word-light.png");
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: tw-logo-word-in 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.1s backwards;
+}
+
+@media (min-width: 600px) {
+  .tw-logo__word {
+    display: block;
+  }
+}
+
+/* Koyu tema: logo beyaza döner, mavi nokta mavi kalır */
+:root[data-theme="dark"] .tw-logo__mark {
+  background-image: url("/images/logo-mark-dark.png");
+  filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.5));
+}
+
+:root[data-theme="dark"] .tw-logo__word {
+  background-image: url("/images/logo-word-dark.png");
+}
+
+/* --- Giriş: işaret yaylanır, yazı soldan açılır --- */
+@keyframes tw-logo-mark-in {
+  from {
+    opacity: 0;
+    transform: scale(0.62) rotate(-12deg);
+  }
+  62% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes tw-logo-word-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
+/* --- Üzerine gelince: işaret hafifçe döner, yazı sağa kayar --- */
+.tw-logo:hover .tw-logo__mark,
+.tw-logo:focus-visible .tw-logo__mark {
+  transform: rotate(-7deg) scale(1.07);
+  filter: drop-shadow(0 6px 14px rgba(47, 59, 255, 0.28));
+}
+
+:root[data-theme="dark"] .tw-logo:hover .tw-logo__mark,
+:root[data-theme="dark"] .tw-logo:focus-visible .tw-logo__mark {
+  filter: drop-shadow(0 6px 16px rgba(101, 112, 255, 0.4));
+}
+
+.tw-logo:hover .tw-logo__word,
+.tw-logo:focus-visible .tw-logo__word {
+  transform: translateX(3px);
+}
+
+/* Mavi noktanın üstünde tek seferlik halka: logoyu canlı gösterir */
+.tw-logo__mark::after {
+  content: "";
+  position: absolute;
+  left: 81.5%;
+  top: 45.4%;
+  width: 30%;
+  aspect-ratio: 1;
+  border: 1.5px solid var(--color-accent, #2f3bff);
+  border-radius: 50%;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.4);
+  pointer-events: none;
+}
+
+.tw-logo:hover .tw-logo__mark::after,
+.tw-logo:focus-visible .tw-logo__mark::after {
+  animation: tw-logo-ping 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes tw-logo-ping {
+  0% {
+    opacity: 0.6;
+    transform: translate(-50%, -50%) scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.25);
+  }
+}
+
+.tw-logo:focus-visible {
+  outline: 2px solid var(--color-accent, #2f3bff);
+  outline-offset: 4px;
+}
+
+/* Hareket azaltma tercihi: animasyon yok, logo anında görünür */
+@media (prefers-reduced-motion: reduce) {
+  .tw-logo__mark,
+  .tw-logo__word,
+  .tw-logo__mark::after {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}
