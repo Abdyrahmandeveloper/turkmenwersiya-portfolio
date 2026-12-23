@@ -163,6 +163,42 @@ function TwArticleDetail(){let{slug:e}=Em(),t=twArticles.find(a=>a.slug===e);if(
     [`02`,`Allow unknown sources:`,`When prompted by Android, allow your browser or file manager to install apps from this source.`],
     [`03`,`Install & play:`,`Open the file, tap Install, and launch Lifeline — the Turkmen story loads automatically.`]
   ]
+},
+{
+  slug:`silksong`,
+  name:`Hollow Knight: Silksong`,
+  subtitle:`Türkmençe + Godmode`,
+  original:`Team Cherry · Action Adventure`,
+  language:`Türkmençe`,
+  version:`v1.0 · Godmode`,
+  platform:`Android APK`,
+  size:`1.99 GB`,
+  fileName:`Silksong_TK_Godmode.apk`,
+  apkUrl:`/downloads/Silksong_TK_Godmode.apk`,
+  icon:`/images/silksong-icon.png`,
+  cover:`/images/silksong-cover.png`,
+  status:`Signed · Godmode`,
+  date:`2026-12-23`,
+  summary:`Hornet's hand-drawn adventure through the kingdom of Pharloom, fully localized into Turkmen and packed with an optional Godmode. Read every line in Turkmen, and tap with three fingers to switch invincibility on or off.`,
+  highlights:[
+    {title:`Full Turkmen translation`,body:`All 36 story and UI text pages are translated into Turkmen: menus, dialogues, journals, quests, items and endings. The game opens directly in Turkmen, and the language can be changed in Options.`},
+    {title:`Godmode on demand`,body:`Godmode stops all damage, knockback and health loss. Tap the screen with three fingers at any time to turn it on or off.`},
+    {title:`Signed & offline APK`,body:`Ready-to-install signed Android package (1.99 GB). Works offline after install. ARM64 (64-bit) devices only; the old version must be uninstalled first.`}
+  ],
+  preview:{
+    header:`Pharloom · Türkmençe`,
+    lines:[
+      `Olar siziň näzik we ajaýyp gözelligiňizi görýärler,`,
+      `Olar siziň zähmet we ynam bilen dokalan asudalygyňyzy görýärler,`,
+      `Siz oýananyňyzda, olar siziň hakyky keşbiňizi görerler,`
+    ],
+    choices:[`Oýny başlat`,`Sazlamalar`]
+  },
+  installSteps:[
+    [`01`,`Download APK:`,`Tap the Download APK button above to save Silksong_TK_Godmode.apk (1.99 GB) to your Android device. Use Wi-Fi for this large file.`],
+    [`02`,`Remove the old version:`,`This APK is signed with a new key. Uninstall the original Silksong first, or Android will refuse to install it. Save data will be erased.`],
+    [`03`,`Allow unknown sources & install:`,`Allow your browser or file manager to install apps, open the file, tap Install and launch the game — it opens directly in Turkmen.`]
+  ]
 }];
 
 function TwDlIcon(){return(0,G.jsxs)(`svg`,{className:`size-4`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:2,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":!0,children:[(0,G.jsx)(`path`,{d:`M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4`}),(0,G.jsx)(`polyline`,{points:`7 10 12 15 17 10`}),(0,G.jsx)(`line`,{x1:12,x2:12,y1:15,y2:3})]})}

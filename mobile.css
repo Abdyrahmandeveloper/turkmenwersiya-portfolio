@@ -1,0 +1,71 @@
+/* ==========================================================================
+   TürkmenWersiya — mobil iyileştirmeler (640px ve altı)
+   Sadece mobil görünümü düzeltir: hero'daki büyük boşluğu kaldırır, başlığı
+   satırı dolduracak kadar büyütür, bölüm aralıklarını sıkılaştırır ve küçük
+   bağlantıların dokunma alanını büyütür.
+   ========================================================================== */
+
+@media (max-width: 639px) {
+  /* 1. Hero: üstteki boş alanı kaldır */
+  section:has(h1.tw-hero-title) {
+    min-height: 0;
+  }
+
+  /* Başlık, satır genişliğini dolduracak şekilde büyür (tek satırda kalır) */
+  h1.tw-hero-title {
+    font-size: clamp(33px, 10.3vw, 41px);
+  }
+
+  /* Başlık menüsü: tüm bağlantılar tek satıra sığsın, kaydırma çubuğu görünmesin */
+  header nav.gap-6 {
+    gap: 3px;
+    scrollbar-width: none;
+  }
+
+  header nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* 2. Bölümler arası dikey boşluk: 96–128px yerine 72px */
+  main > section {
+    padding-top: 72px !important;
+  }
+
+  main > section:first-child {
+    padding-top: 0 !important;
+  }
+
+  /* 3. Küçük bağlantıların dokunma alanını büyüt; görünüm aynı kalır */
+  header nav a,
+  .tw-logo,
+  .tw-hero-link,
+  header .tw-theme-btn,
+  footer ul a {
+    position: relative;
+  }
+
+  header nav a::after,
+  header .tw-theme-btn::after {
+    content: "";
+    position: absolute;
+    inset: -12px -3px;
+  }
+
+  .tw-logo::after {
+    content: "";
+    position: absolute;
+    inset: -10px -6px;
+  }
+
+  .tw-hero-link::after {
+    content: "";
+    position: absolute;
+    inset: -10px -4px;
+  }
+
+  footer ul a::after {
+    content: "";
+    position: absolute;
+    inset: -14px -6px;
+  }
+}
