@@ -5,6 +5,7 @@
 Official portfolio website for **Turkmenwersiya** — Founded by **Abdyrahman Döwletgulyýew** (Mobile Developer, AI Engineer & Data Engineer based in Ashgabat, Turkmenistan).
 
 Live site: [turkmenwersiya.tech](https://turkmenwersiya.tech)
+Repository: [github.com/turkmenwersiya/turkmenwersiya-portfolio](https://github.com/turkmenwersiya/turkmenwersiya-portfolio)
 
 ## About the Brand
 
@@ -24,7 +25,7 @@ Turkmenwersiya is a technology brand built around one simple idea: real problems
 
 - Website: [turkmenwersiya.tech](https://turkmenwersiya.tech)
 - About: [turkmenwersiya.tech/about](https://turkmenwersiya.tech/about)
-- GitHub: [github.com/Abdyrahmandeveloper](https://github.com/Abdyrahmandeveloper)
+- GitHub: [github.com/turkmenwersiya](https://github.com/turkmenwersiya)
 - LinkedIn: [linkedin.com/in/turkmenwersiya](https://www.linkedin.com/in/turkmenwersiya)
 - Instagram: [@turkmenwersiya](https://www.instagram.com/turkmenwersiya/)
 - Email: support@turkmenwersiya.tech
