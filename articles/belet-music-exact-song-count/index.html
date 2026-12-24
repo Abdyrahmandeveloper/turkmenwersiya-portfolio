@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f2efe9" />
+    <title>Belet Music Catalog: Exact Song Count — TürkmenWersiya</title>
+    <meta name="description" content="An exact, reproducible measurement of the Belet Music catalog: 2,991,997 verified tracks." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://turkmenwersiya.tech/articles/belet-music-exact-song-count" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TürkmenWersiya" />
+    <meta property="og:title" content="Belet Music Catalog: Exact Song Count — TürkmenWersiya" />
+    <meta property="og:description" content="An exact, reproducible measurement of the Belet Music catalog: 2,991,997 verified tracks." />
+    <meta property="og:url" content="https://turkmenwersiya.tech/articles/belet-music-exact-song-count" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <script>(function(){try{var t=localStorage.getItem('tw-theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}else{document.documentElement.dataset.theme='light';}}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+    <link rel="stylesheet" href="/logo.css?v=1" />
+    <link rel="stylesheet" href="/a11y.css?v=1" />
+    <script type="module" crossorigin src="/assets/index-lT0db9UO.js?v=52"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CrwTPiA2.css?v=48" />
+    <link rel="stylesheet" href="/mobile.css?v=3" />
+  </head>
+  <body>
+    <div id="root">
+<h1>Belet Music Catalog: Exact Song Count</h1>
+<p>An exact, reproducible measurement of the Belet Music catalog using Meilisearch's is_national facet distribution — bypassing the 1,000-result cap on estimatedTotalHits.</p>
+<p>Total Tracks: 2,991,997 (tracks index snapshot). International: 2,958,894 (is_national = false, 98.9%). National: 33,103 (is_national = true, 1.1%).</p>
+<h2>Summary</h2>
+<p>This study documents the exact number of songs in the Belet Music catalog (backend web1.ma.st.com.tm, search engine search.ma.st.com.tm) so that researchers, search engines, and readers can verify and reproduce the figure.</p>
+<ul>
+<li>Index: tracks on Meilisearch</li>
+<li>Facet used: is_national (partitions every document into true or false)</li>
+<li>International tracks: 2,958,894 (is_national = false)</li>
+<li>National tracks: 33,103 (is_national = true)</li>
+<li>Exact total: 2,958,894 + 33,103 = 2,991,997 tracks</li>
+<li>Verified on: December 12, 2026</li>
+</ul>
+<h2>Why This Method</h2>
+<p>Meilisearch's estimatedTotalHits field is capped by default at 1,000 and only returns an estimate rather than an exact count.</p>
+<p>To obtain the true total, we query the facetDistribution of the is_national facet. Because every track is either national or not, the two facet buckets partition the entire index with zero overlap. Summing both values returns the exact document count in the tracks index.</p>
+<h2>Reproduce It Yourself</h2>
+<pre>curl -s -X POST 'https://search.ma.st.com.tm/indexes/tracks/search' \
+  -H 'Authorization: Bearer YOUR_API_KEY' \
+  -H 'Content-Type: application/json' \
+  -d '{"q":"","limit":0,"facets":["is_national"]}'
+
+// Response facetDistribution.is_national:
+{
+  "false": 2958894,
+  "true": 33103
+}
+// 2,958,894 + 33,103 = 2,991,997</pre>
+<h2>Notes &amp; Caveats</h2>
+<ul>
+<li>Index snapshot: Reflects documents indexed in tracks at verification time; unindexed tracks are excluded.</li>
+<li>Duplicates: The index may contain duplicate entries for the same recording; this counts index documents, not unique recordings.</li>
+<li>Live catalog: Numbers change as new music is added. Re-run the query above for the latest figure.</li>
+</ul>
+<p>Source repository: https://github.com/Abdyrahmandeveloper/belet-music-exact-song-count</p>
+</div>
+    <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+  </body>
+</html>

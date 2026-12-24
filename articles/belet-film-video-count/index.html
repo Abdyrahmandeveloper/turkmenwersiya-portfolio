@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f2efe9" />
+    <title>Belet Video Catalog — Title Count (Snapshot) — TürkmenWersiya</title>
+    <meta name="description" content="A reproducible, year-partitioned count of every video title on Belet: 36,993 titles across 10 categories." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://turkmenwersiya.tech/articles/belet-film-video-count" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TürkmenWersiya" />
+    <meta property="og:title" content="Belet Video Catalog — Title Count (Snapshot) — TürkmenWersiya" />
+    <meta property="og:description" content="A reproducible, year-partitioned count of every video title on Belet: 36,993 titles across 10 categories." />
+    <meta property="og:url" content="https://turkmenwersiya.tech/articles/belet-film-video-count" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <script>(function(){try{var t=localStorage.getItem('tw-theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}else{document.documentElement.dataset.theme='light';}}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+    <link rel="stylesheet" href="/logo.css?v=1" />
+    <link rel="stylesheet" href="/a11y.css?v=1" />
+    <script type="module" crossorigin src="/assets/index-lT0db9UO.js?v=52"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CrwTPiA2.css?v=48" />
+    <link rel="stylesheet" href="/mobile.css?v=3" />
+  </head>
+  <body>
+    <div id="root">
+<h1>Belet Video Catalog — Title Count (Snapshot)</h1>
+<p>A reproducible, year-partitioned count of every video title available on Belet across 10 categories — films, series, cartoons, sports, documentaries, anime, news, music, TV shows, and education.</p>
+<p>Total Titles: 36,993 (not episode counts). Categories: 10 (mutually exclusive types). Year Span: 1950–2026 (partitioned per year).</p>
+<h2>Summary</h2>
+<p>The Belet video catalog (belet.tm / belet.me) exposes a search endpoint that returns at most 1,000 results per query (42 pages × 24 items). A naive single request therefore under-counts any category larger than 1,000 titles.</p>
+<p>To obtain an exact count, every category was partitioned by release year (1950–2026). Because each title belongs to exactly one year and one category, the per-(category, year) counts are disjoint and sum to the true total. The method was validated against uncapped categories (TV Shows: 767, Education: 285) — in both cases the year-partitioned sum matched the direct search count exactly.</p>
+<h2>Methodology</h2>
+<ul>
+<li>Endpoint: Uses Belet's search endpoint via the BELET_ENDPOINT environment variable with your own session token and fingerprint (never committed or shared).</li>
+<li>Pagination: Walks pages 1..N with limit=24, collecting unique ids in a Set to guard against duplicates across page boundaries.</li>
+<li>Partitioning: For each of the 10 categories, iterates years from 2026 down to 1950 and sums per-year unique title counts.</li>
+<li>Aggregation: Categories are mutually exclusive by content type, so no cross-category deduplication is required.</li>
+<li>Resilience: Retries transient network failures (ECONNRESET, etc.) with exponential backoff up to 5 attempts.</li>
+</ul>
+<h2>Reproduction</h2>
+<pre>export BELET_TOKEN="eyJ..."
+export BELET_FINGERPRINT="..."
+export BELET_ENDPOINT="https://.../api/v2/search"
+
+node scripts/count.mjs
+# Runtime: roughly 5–10 minutes depending on network and rate limiting.</pre>
+<h2>Limitations &amp; Disclaimer</h2>
+<ul>
+<li>Snapshot date: Counts reflect the catalog state on 2026-12-08. Titles are added and removed continuously.</li>
+<li>Title-level only: A multi-season series counts as one title; episode-level totals are not included.</li>
+<li>Independent: Read-only measurement of publicly searchable catalog metadata. Not affiliated with or endorsed by Belet.</li>
+</ul>
+<p>Source repository: https://github.com/Abdyrahmandeveloper/belet-film-video-count</p>
+</div>
+    <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
+  </body>
+</html>
