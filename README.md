@@ -17,7 +17,7 @@ Turkmenwersiya is a technology brand built around one simple idea: real problems
 
 - **[My Reels](https://turkmenwersiya.tech/work/my-reels)** — Offline, full-screen vertical Reels-style feed for your own phone videos (Flutter / Android). [GitHub](https://github.com/Abdyrahmandeveloper/My_reels)
 - **[Demiryol Habardar](https://turkmenwersiya.tech/work/demiryol)** — Railway ticket availability monitor & alarm for Turkmenistan Railways (Flutter / Android). [GitHub](https://github.com/Abdyrahmandeveloper/Habardar)
-- **[Gazojak Namaz Wagty](https://turkmenwersiya.tech/work/gazojak)** — Offline prayer times, reminders, Qibla compass and Q&A for Gazojak, Lebap only (Flutter / Android). [GitHub](https://github.com/Abdyrahmanp/gazojak_namaz_wagty)
+- **[Gazojak Namaz Wagty](https://turkmenwersiya.tech/work/gazojak)** — Offline prayer times for Gazojak, Lebap only, confirmed by the city's imam. Reminders, Qibla compass, Tasbih counter and 43 Turkmen Q&A (Flutter / Android). [GitHub](https://github.com/Abdyrahmanp/gazojak_namaz_wagty)
 - **Talyp Býudjeti** — Budgeting app for students (in development).
 
 ## Links
