@@ -174,7 +174,7 @@ function TwArticleDetail(){let{slug:e}=Em(),t=twArticles.find(a=>a.slug===e);if(
   platform:`Android APK`,
   size:`1.99 GB`,
   fileName:`Silksong_TK_Godmode.apk`,
-  apkUrl:`https://github.com/turkmenwersiya/versions/releases/download/silksong-v1.0/Silksong_TK_Godmode.apk`,
+  apkUrl:`https://buzzheavier.com/hpipvggl198d`,
   icon:`/images/silksong-icon.png`,
   cover:`/images/silksong-cover.png`,
   status:`Signed · Godmode`,
