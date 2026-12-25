@@ -23,7 +23,7 @@ Error generating stack: `+e.message+`
   metricUnit:`verified tracks`,
   title:`Belet Music Catalog: Exact Song Count`,
   summary:`An exact, reproducible measurement of the Belet Music catalog using Meilisearch's is_national facet distribution — bypassing the 1,000-result cap on estimatedTotalHits.`,
-  repo:`https://github.com/Abdyrahmandeveloper/belet-music-exact-song-count`,image:`/images/articles/belet-music-header.jpg`,
+  repo:`https://github.com/Abdyrahmandeveloper/belet-music-exact-song-count`,image:`/images/articles/belet-music-header.jpg?v=2`,
   miniBars:[{pct:98.9,alt:!1},{pct:1.1,alt:!0}],
   stats:[
     {label:`Total Tracks`,value:`2,991,997`,sub:`tracks index snapshot`,accent:!0},
