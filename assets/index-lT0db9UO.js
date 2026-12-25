@@ -75,10 +75,10 @@ Error generating stack: `+e.message+`
   date:`2026-12-08`,
   readTime:`4 min read`,
   metric:`36,993`,
-  metricUnit:`video titles`,
+  metricUnit:`film titles`,
   title:`Belet Film Catalog — Title Count (Snapshot)`,
-  summary:`A reproducible, year-partitioned count of every video title available on Belet across 10 categories — films, series, cartoons, sports, documentaries, anime, news, music, TV shows, and education.`,
-  repo:`https://github.com/Abdyrahmandeveloper/belet-film-video-count`,image:`/images/articles/belet-film-header.jpg?v=2`,
+  summary:`A reproducible, year-partitioned count of every film title available on Belet across 10 categories — films, series, cartoons, sports, documentaries, anime, news, music, TV shows, and education.`,
+  repo:`https://github.com/Abdyrahmandeveloper/belet-film-video-count`,image:`/images/articles/belet-film-header.jpg?v=3`,
   miniBars:[{pct:37.7,alt:!1},{pct:23.7,alt:!0},{pct:10.2,alt:!1},{pct:8.4,alt:!0},{pct:20,alt:!1}],
   stats:[
     {label:`Total Titles`,value:`36,993`,sub:`not episode counts`,accent:!0},
