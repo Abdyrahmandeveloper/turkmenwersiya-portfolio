@@ -76,9 +76,9 @@ Error generating stack: `+e.message+`
   readTime:`4 min read`,
   metric:`36,993`,
   metricUnit:`film titles`,
-  title:`Belet Film Catalog — Title Count (Snapshot)`,
-  summary:`A reproducible, year-partitioned count of every film title available on Belet across 10 categories — films, series, cartoons, sports, documentaries, anime, news, music, TV shows, and education.`,
-  repo:`https://github.com/Abdyrahmandeveloper/belet-film-video-count`,image:`/images/articles/belet-film-header.jpg?v=3`,
+  title:`Inside Belet Film: Counting All 36,993 Titles`,
+  summary:`How year-partitioned API queries bypassed a 1,000-result cap to reveal the true size of Belet's catalog across 10 categories (1950–2026).`,
+  repo:`https://github.com/Abdyrahmandeveloper/belet-film-video-count`,image:`/images/articles/belet-film-header.jpg?v=4`,
   miniBars:[{pct:37.7,alt:!1},{pct:23.7,alt:!0},{pct:10.2,alt:!1},{pct:8.4,alt:!0},{pct:20,alt:!1}],
   stats:[
     {label:`Total Titles`,value:`36,993`,sub:`not episode counts`,accent:!0},
@@ -123,7 +123,7 @@ node scripts/count.mjs
       [`Independent:`,`Read-only measurement of publicly searchable catalog metadata. Not affiliated with or endorsed by Belet.`]
     ]}
   ],
-  citation:`Döwletgulyýew, A. (2026). Belet Film Catalog — Title Count (Snapshot). GitHub. https://github.com/Abdyrahmandeveloper/belet-film-video-count`
+  citation:`Döwletgulyýew, A. (2026). Inside Belet Film: Counting All 36,993 Titles. GitHub. https://github.com/Abdyrahmandeveloper/belet-film-video-count`
 }];
 
 function TwArticlesPage(){return(0,G.jsxs)(`article`,{className:`tw-art-wrap`,children:[(0,G.jsxs)(`header`,{className:`tw-art-head`,children:[(0,G.jsxs)(`p`,{className:`tw-eyebrow`,children:[(0,G.jsx)(`span`,{className:`tw-dot`,"aria-hidden":!0}),`Research & Notes`]}),(0,G.jsx)(xg,{as:`h1`,className:`tw-art-title`,lines:[`Articles`]}),(0,G.jsx)(Sg,{delay:.1,children:(0,G.jsx)(`p`,{className:`tw-art-sub`,children:`Independent data research, catalog measurements, and technical write-ups — documented with reproducible steps.`})})]}),(0,G.jsx)(`div`,{className:`tw-art-grid`,children:twArticles.map((e,t)=>(0,G.jsx)(Sg,{delay:t*.08,children:(0,G.jsxs)(Rh,{to:`/articles/${e.slug}`,className:`tw-art-card`,children:[(0,G.jsx)(`img`,{src:e.image,alt:e.title,loading:`lazy`,style:{width:`100%`,height:`150px`,objectFit:`cover`,borderRadius:`10px`,marginBottom:`12px`}}),(0,G.jsxs)(`div`,{children:[(0,G.jsxs)(`div`,{className:`tw-art-card-top`,children:[(0,G.jsx)(`span`,{className:`tw-art-badge`,children:e.category}),(0,G.jsxs)(`span`,{className:`tw-art-date`,children:[e.date,` · `,e.readTime]})]}),(0,G.jsxs)(`div`,{className:`tw-art-card-metric`,children:[(0,G.jsx)(`span`,{className:`tw-art-card-num`,children:e.metric}),(0,G.jsx)(`span`,{className:`tw-art-card-unit`,children:e.metricUnit})]}),(0,G.jsx)(`div`,{className:`tw-art-mini-bars`,"aria-hidden":!0,children:e.miniBars.map((b,i)=>(0,G.jsx)(`span`,{className:b.alt?`tw-art-mini-seg-alt`:`tw-art-mini-seg`,style:{width:`${b.pct}%`}},i))}),(0,G.jsx)(`h2`,{className:`tw-art-card-title`,children:e.title}),(0,G.jsx)(`p`,{className:`tw-art-card-desc`,children:e.summary})]}),(0,G.jsxs)(`div`,{className:`tw-art-card-foot`,children:[(0,G.jsx)(`span`,{children:`Read article`}),(0,G.jsx)(ug,{className:`size-4`})]})]})},e.slug))})]})}
