@@ -1,75 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://turkmenwersiya.tech/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/og-cover.png</image:loc>
+      <image:title>TürkmenWersiya — Solutions for Turkmenistan. Built in Turkmen.</image:title>
+      <image:caption>TürkmenWersiya builds mobile applications and Turkmen versions of world-class digital tools.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/logo-full-light.png</image:loc>
+      <image:title>TürkmenWersiya logo</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/versions/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/og-cover.png</image:loc>
+      <image:title>Türkmen versions of world-class apps and games</image:title>
+      <image:caption>Turkmen versions of world-class apps and games by TürkmenWersiya.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/versions/lifeline/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/lifeline-splash.png</image:loc>
+      <image:title>Lifeline Turkmen version — splash screen</image:title>
+      <image:caption>Lifeline interactive story game, fully localized into Turkmen.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/lifeline-icon.png</image:loc>
+      <image:title>Lifeline Turkmen version — app icon</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/versions/silksong/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/silksong-cover.png</image:loc>
+      <image:title>Hollow Knight: Silksong Turkmen version with Godmode — cover art</image:title>
+      <image:caption>Hornet's hand-drawn adventure through Pharloom, localized into Turkmen with an optional Godmode.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/silksong-icon.png</image:loc>
+      <image:title>Hollow Knight: Silksong Turkmen version — app icon</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/versions/hollow-knight/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/hollow-knight-cover.png</image:loc>
+      <image:title>Hollow Knight Turkmen version — cover art</image:title>
+      <image:caption>The hand-drawn action-adventure through Hallownest, fully localized into Turkmen.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/hollow-knight-icon.png</image:loc>
+      <image:title>Hollow Knight Turkmen version — app icon</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/articles/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/articles/belet-music-header.jpg</image:loc>
+      <image:title>Belet Music Catalog: Exact Song Count</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/articles/belet-film-header.jpg</image:loc>
+      <image:title>Inside Belet Film: Counting All 36,993 Titles</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/articles/belet-music-exact-song-count/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/articles/belet-music-header.jpg</image:loc>
+      <image:title>Belet Music Catalog: Exact Song Count — 2,991,997 verified tracks</image:title>
+      <image:caption>An exact, reproducible measurement of the Belet Music catalog.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/articles/belet-film-video-count/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/articles/belet-film-header.jpg</image:loc>
+      <image:title>Inside Belet Film: Counting All 36,993 Titles</image:title>
+      <image:caption>A year-partitioned count of every film title available on Belet.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/about/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/portrait-light.jpg</image:loc>
+      <image:title>Abdyrahman Döwletgulyýew — founder of TürkmenWersiya</image:title>
+      <image:caption>Mobile Developer and AI Engineer based in Ashgabat, Turkmenistan.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/work/my-reels/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/baslik_my_reels.webp</image:loc>
+      <image:title>My Reels — Reels-style feed for your own phone videos</image:title>
+      <image:caption>My Reels turns your phone videos into a private Reels-style feed, fully offline.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/shots/01_reels_feed.webp</image:loc>
+      <image:title>My Reels app screenshot — full-screen vertical video feed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/shots/05_search.webp</image:loc>
+      <image:title>My Reels app screenshot — search screen</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/work/gazojak/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/gazojak.webp</image:loc>
+      <image:title>Gazojak Namaz Wagty — prayer times app for Gazojak, Lebap</image:title>
+      <image:caption>Offline prayer times for Gazojak, confirmed by the city's imam.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/shots/gazojak-wagtlar.webp</image:loc>
+      <image:title>Gazojak Namaz Wagty screenshot — daily prayer times</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/shots/gazojak-kybla.webp</image:loc>
+      <image:title>Gazojak Namaz Wagty screenshot — Qibla compass</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://turkmenwersiya.tech/work/demiryol/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/baslik_habardar.webp</image:loc>
+      <image:title>Habardar — train ticket availability alarm</image:title>
+      <image:caption>Habardar watches railway.gov.tm and alerts you when a seat opens.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/shots/habardar-home.webp</image:loc>
+      <image:title>Habardar app screenshot — home screen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://turkmenwersiya.tech/images/shots/habardar-seats.webp</image:loc>
+      <image:title>Habardar app screenshot — available seats</image:title>
+    </image:image>
   </url>
 </urlset>
