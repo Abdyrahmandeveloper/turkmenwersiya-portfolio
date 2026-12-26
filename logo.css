@@ -109,18 +109,30 @@
 }
 
 /* --- Üzerine gelince: işaret hafifçe döner, yazı sağa kayar --- */
-.tw-logo:hover .tw-logo__mark,
+@media (hover: hover) {
+  .tw-logo:hover .tw-logo__mark {
+    transform: rotate(-7deg) scale(1.07);
+    filter: drop-shadow(0 6px 14px rgba(47, 59, 255, 0.28));
+  }
+
+  :root[data-theme="dark"] .tw-logo:hover .tw-logo__mark {
+    filter: drop-shadow(0 6px 16px rgba(101, 112, 255, 0.4));
+  }
+
+  .tw-logo:hover .tw-logo__word {
+    transform: translateX(3px);
+  }
+}
+
 .tw-logo:focus-visible .tw-logo__mark {
   transform: rotate(-7deg) scale(1.07);
   filter: drop-shadow(0 6px 14px rgba(47, 59, 255, 0.28));
 }
 
-:root[data-theme="dark"] .tw-logo:hover .tw-logo__mark,
 :root[data-theme="dark"] .tw-logo:focus-visible .tw-logo__mark {
   filter: drop-shadow(0 6px 16px rgba(101, 112, 255, 0.4));
 }
 
-.tw-logo:hover .tw-logo__word,
 .tw-logo:focus-visible .tw-logo__word {
   transform: translateX(3px);
 }
@@ -140,7 +152,12 @@
   pointer-events: none;
 }
 
-.tw-logo:hover .tw-logo__mark::after,
+@media (hover: hover) {
+  .tw-logo:hover .tw-logo__mark::after {
+    animation: tw-logo-ping 1s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
 .tw-logo:focus-visible .tw-logo__mark::after {
   animation: tw-logo-ping 1s cubic-bezier(0.22, 1, 0.36, 1);
 }
