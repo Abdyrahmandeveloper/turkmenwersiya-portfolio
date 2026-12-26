@@ -199,6 +199,42 @@ function TwArticleDetail(){let{slug:e}=Em(),t=twArticles.find(a=>a.slug===e);if(
     [`02`,`Remove the old version:`,`This APK is signed with a new key. Uninstall the original Silksong first, or Android will refuse to install it. Save data will be erased.`],
     [`03`,`Allow unknown sources & install:`,`Allow your browser or file manager to install apps, open the file, tap Install and launch the game — it opens directly in Turkmen.`]
   ]
+}
+,{
+  slug:`hollow-knight`,
+  name:`Hollow Knight`,
+  subtitle:`Türkmençe wersiýa`,
+  original:`Team Cherry · Action Adventure`,
+  language:`Türkmençe`,
+  version:`v1.0`,
+  platform:`Android APK`,
+  size:`981 MB`,
+  fileName:`HollowKnight_TK_SIGNED.apk`,
+  apkUrl:`https://buzzheavier.com/rbzeic13g9hh`,
+  icon:`/images/hollow-knight-icon.png`,
+  cover:`/images/hollow-knight-cover.png`,
+  status:`Signed · Ready`,
+  date:`2026-12-26`,
+  summary:`The award-winning hand-drawn action-adventure through the ruined kingdom of Hallownest, fully localized into Turkmen. Explore caves, fight bosses and uncover the kingdom's secrets — every menu, dialogue, item and ending is in Turkmen.`,
+  highlights:[
+    {title:`Full Turkmen translation`,body:`All dialogues, menus, items, charms, lore tablets and endings are translated into Turkmen. The game opens directly in Turkmen, and the language can be changed in Options.`},
+    {title:`Hand-drawn world & bosses`,body:`Explore the interconnected caves of Hallownest, upgrade your nail, unlock charms and discover multiple endings in a classic 2D action-adventure.`},
+    {title:`Signed & offline APK`,body:`Ready-to-install signed Android package (981 MB). Works offline after install. ARM (32-bit) devices only; the old version must be uninstalled first.`}
+  ],
+  preview:{
+    header:`Dirtmaut · Türkmençe`,
+    lines:[
+      `Heý, ýolagçy! Gynansak-da, seni garşylamaga indi diňe men galdym.`,
+      `Görýäň-ä, şäherçämiz ýuwaş-ýuwaşdan ümsümlige gaplandy.`,
+      `Birwagtlar şäherimiziň aşagynda äpet bir patyşalyk bardy.`
+    ],
+    choices:[`Oýna başla`,`Sazlamalar`]
+  },
+  installSteps:[
+    [`01`,`Download APK:`,`Tap the Download APK button above. The Buzzheavier page opens in a new tab. Tap its Download button to save HollowKnight_TK_SIGNED.apk (981 MB). Use Wi-Fi for this large file.`],
+    [`02`,`Remove the old version:`,`This APK is signed with a new key. Uninstall any older Hollow Knight first, or Android will refuse to install it. Save data will be erased.`],
+    [`03`,`Allow unknown sources & install:`,`Allow your browser or file manager to install apps, open the file, tap Install and launch the game — it opens directly in Turkmen.`]
+  ]
 }];
 
 function TwDlIcon(){return(0,G.jsxs)(`svg`,{className:`size-4`,viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,strokeWidth:2,strokeLinecap:`round`,strokeLinejoin:`round`,"aria-hidden":!0,children:[(0,G.jsx)(`path`,{d:`M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4`}),(0,G.jsx)(`polyline`,{points:`7 10 12 15 17 10`}),(0,G.jsx)(`line`,{x1:12,x2:12,y1:15,y2:3})]})}

@@ -1,5 +1,5 @@
-const CACHE_NAME = 'turkmenwersiya-v8';
-const PRECACHE = ['/', '/logo.css?v=1', '/mobile.css?v=3', '/images/silksong-icon.png', '/manifest.json', '/favicon-32.png'];
+const CACHE_NAME = 'turkmenwersiya-v9';
+const PRECACHE = ['/', '/logo.css?v=1', '/mobile.css?v=3', '/images/silksong-icon.png', '/images/hollow-knight-icon.png', '/manifest.json', '/favicon-32.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
